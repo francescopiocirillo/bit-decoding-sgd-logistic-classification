@@ -88,12 +88,6 @@ The project brief is available both in English and Italian.
 
 This project was created as part of the *Data Science & Data Analysis* course (2024/2025) for the Master’s Degree in Computer Engineering at the **University of Salerno**.
 
-## 👥 Team – University of Salerno
-    
-* [@francescopiocirillo](https://github.com/francescopiocirillo)
-    
-* [@alefaso-lucky](https://github.com/alefaso-lucky)
-
 ## 📬 Contacts
 
 ✉️ Got feedback or want to contribute? Feel free to open an Issue or submit a Pull Request!
